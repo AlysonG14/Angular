@@ -1,0 +1,19 @@
+<p>Hello my name is: {{ nome() }}</p>
+<app-header></app-header>
+<router-outlet></router-outlet>
+
+<img [src]="img" alt="Image Of Desert">
+<button disabled="disabled">Hi</button>
+
+<button (click)="sayHello($event)">Say Hello</button>
+
+@if(disabled){
+    <p>Hi</p>
+}@else{
+  <p>Goodbye</p>
+}
+<ul>
+@for (toDo of toDos; track $index) {
+  <li>{{ $index }} - {{ toDo }}</li>
+}
+</ul>
